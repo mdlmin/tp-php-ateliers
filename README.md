@@ -7,9 +7,11 @@ Petit site PHP pour afficher les ateliers, filtrer par journée et envoyer une d
 Dans un terminal, placez-vous dans ce dossier puis lancez :
 
 ```bash
-php -S localhost:8000
+php -S 127.0.0.1:8766
 ```
 
-Ouvrez ensuite <http://localhost:8000> dans le navigateur.
+Ouvrez ensuite <http://127.0.0.1:8766> dans le navigateur. Si ce port est déjà utilisé, choisissez-en un autre et utilisez-le aussi dans l’adresse du navigateur.
+
+GitHub stocke le code mais n’exécute pas le site PHP. Il faut le lancer avec un serveur PHP local.
 
 Les demandes sont vérifiées mais ne modifient pas le nombre de places du programme.
